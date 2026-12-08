@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="280" viewBox="0 0 860 280">
+<style>
+text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;font-size:14px}
+.p{fill:#3fb950;font-weight:700} .c{fill:#e6edf3} .o{fill:#8b949e} .tt{fill:#8b949e;font-size:12px}
+</style>
+<rect width="860" height="280" rx="12" fill="#0d1117" stroke="#30363d"/>
+<rect width="860" height="38" rx="12" fill="#161b22"/><rect y="26" width="860" height="12" fill="#161b22"/><line x1="0" y1="38" x2="860" y2="38" stroke="#30363d"/>
+<circle cx="24" cy="19" r="6" fill="#ff5f56"/><circle cx="44" cy="19" r="6" fill="#ffbd2e"/><circle cx="64" cy="19" r="6" fill="#27c93f"/>
+<text x="430.0" y="24" text-anchor="middle" class="tt">jayneel@raleigh: ~</text>
+<g opacity="0"><set attributeName="opacity" to="1" begin="0.60s" fill="freeze"/>
+<text x="28" y="80" class="p">❯</text>
+<clipPath id="c80"><rect x="46" y="60" height="28" width="0"><animate attributeName="width" from="0" to="54.400000000000006" begin="0.60s" dur="0.42s" fill="freeze" calcMode="discrete" values="0.0;8.4;16.8;25.2;33.6;42.0;50.4"/></rect></clipPath>
+<text x="46" y="80" class="c" clip-path="url(#c80)">whoami</text></g>
+<text x="46" y="110" class="o" opacity="0">Jayneel Shah  ·  AI Engineer @ O5 Apparel  ·  NC State M.S. CS '26<set attributeName="opacity" to="1" begin="1.37s" fill="freeze"/></text>
+<g opacity="0"><set attributeName="opacity" to="1" begin="1.87s" fill="freeze"/>
+<text x="28" y="140" class="p">❯</text>
+<clipPath id="c140"><rect x="46" y="120" height="28" width="0"><animate attributeName="width" from="0" to="113.2" begin="1.87s" dur="0.91s" fill="freeze" calcMode="discrete" values="0.0;8.4;16.8;25.2;33.6;42.0;50.4;58.8;67.2;75.6;84.0;92.4;100.8;109.2"/></rect></clipPath>
+<text x="46" y="140" class="c" clip-path="url(#c140)">cat focus.txt</text></g>
+<text x="46" y="170" class="o" opacity="0">LLM tooling  ·  MCP servers  ·  document + data pipelines on Azure<set attributeName="opacity" to="1" begin="3.13s" fill="freeze"/></text>
+<g opacity="0"><set attributeName="opacity" to="1" begin="3.63s" fill="freeze"/>
+<text x="28" y="200" class="p">❯</text>
+<clipPath id="c200"><rect x="46" y="180" height="28" width="0"><animate attributeName="width" from="0" to="121.60000000000001" begin="3.63s" dur="0.98s" fill="freeze" calcMode="discrete" values="0.0;8.4;16.8;25.2;33.6;42.0;50.4;58.8;67.2;75.6;84.0;92.4;100.8;109.2;117.6"/></rect></clipPath>
+<text x="46" y="200" class="c" clip-path="url(#c200)">./status --now</text></g>
+<g opacity="0"><set attributeName="opacity" to="1" begin="4.96s" fill="freeze"/><circle cx="51" cy="225" r="5" fill="#3fb950"/><text x="62" y="230" class="o">shipping AI tools at work</text></g>
+<g opacity="0"><set attributeName="opacity" to="1" begin="5.26s" fill="freeze"/><circle cx="303.0" cy="225" r="5" fill="#3fb950"/><text x="314.0" y="230" class="o">back to GRASS GIS PRs</text></g>
+<g opacity="0"><set attributeName="opacity" to="1" begin="5.56s" fill="freeze"/><circle cx="521.4" cy="225" r="5" fill="#d29922"/><text x="532.4" y="230" class="o">building on the side</text></g>
+<g opacity="0"><set attributeName="opacity" to="1" begin="5.86s" fill="freeze"/><text x="28" y="260" class="p">❯</text><rect x="46" y="245" width="9" height="18" fill="#58a6ff"><animate attributeName="opacity" values="1;1;0;0" dur="1s" repeatCount="indefinite"/></rect></g>
+</svg>
