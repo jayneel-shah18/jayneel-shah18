@@ -1,62 +1,73 @@
-<!---
-jayneel-shah18/jayneel-shah18 is a ✨ special ✨ repository because its `README.md` appears on your GitHub profile.
--->
-<!---
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/80264736/170685085-b25a9293-7233-4675-9f2d-ec7a1de8cfaf.gif" width="400"/>
-</p>
--->
-<h2 align="center">Hi, I am Jayneel Shah 👋</h2>
-
-<p align="center">
-  Graduate Student · Software Engineer · Data & AI Enthusiast · Open Source Contributor
+  <img src="./assets/terminal.svg" alt="Terminal: Jayneel Shah, AI Engineer at O5 Apparel, NC State M.S. CS '26" width="100%"/>
 </p>
 
+<p align="center">
+  <a href="https://jayneel-shah18.github.io"><img src="https://img.shields.io/badge/~/portfolio-0d1117?style=for-the-badge&logo=githubpages&logoColor=58a6ff" alt="Portfolio"/></a>
+  <a href="https://www.linkedin.com/in/jayneel-m-shah/"><img src="https://img.shields.io/badge/~/linkedin-0d1117?style=for-the-badge&logo=linkedin&logoColor=58a6ff" alt="LinkedIn"/></a>
+  <a href="https://twitter.com/thejayneelshah"><img src="https://img.shields.io/badge/~/x-0d1117?style=for-the-badge&logo=x&logoColor=58a6ff" alt="X"/></a>
+  <a href="https://jayneelshah18.medium.com/"><img src="https://img.shields.io/badge/~/medium-0d1117?style=for-the-badge&logo=medium&logoColor=58a6ff" alt="Medium"/></a>
+  <a href="mailto:jayneel.shah18@gmail.com"><img src="https://img.shields.io/badge/~/mail-0d1117?style=for-the-badge&logo=gmail&logoColor=58a6ff" alt="Email"/></a>
+</p>
 
-## 📌 About Me
+### `$ git diff README.md`
 
-I am a Computer Science graduate student at NC State University with hands-on experience in software engineering, data analytics, machine learning, and geospatial systems. I enjoy working on meaningful projects that blend software engineering with research and data-driven decision-making.
-
-I have contributed to open-source projects like GRASS GIS, built AI-powered prototypes, and published research on crop yield analytics. I value clean code, reproducible results, and collaboration.
-
-
-## 🔭 What I am Working On
-
-- Regression testing and scientific debugging in [GRASS](https://github.com/OSGeo/grass)
-- An AI-powered virtual wardrobe for personalized styling
+```diff
+- Graduate Student · Data & AI Enthusiast
++ AI Engineer @ O5 Apparel: building AI tooling and internal platforms on Azure
 - Mastering DSA patterns for technical interviews
++ Shipping MCP servers, document pipelines, and data automation to production
+- Regression testing in GRASS GIS
++ 34 merged PRs later, getting back into GRASS GIS
+```
 
+### `$ git log --oneline --graph career`
 
-## 💡 Core Skills
+```
+* (HEAD -> main) feat: AI Engineer @ O5 Apparel. LLM tooling, MCP, Azure
+* (tag: v2026.05) release: M.S. Computer Science, NC State. 4.0 GPA
+* merge: GRASS GIS (OSGeo). 34 PRs merged into 8.4.2 and 8.5.0
+* feat: data ingestion + query optimization @ Charles Aris
+* feat: ML inference with GANs, PyTorch, OpenCV @ Fx is AI
+* feat: engineering @ PayPal
+* init: geospatial data engineering @ ISRO
+```
 
-<p align="left">
-  <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/c-colored.svg" width="36" height="36" alt="C" />
-  <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/cplusplus-colored.svg" width="36" height="36" alt="C++" />
-  <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/python-colored.svg" width="36" height="36" alt="Python" />
-  <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/java-colored.svg" width="36" height="36" alt="Java" />
-  <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/html5-colored.svg" width="36" height="36" alt="HTML5" />
-  <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/css3-colored.svg" width="36" height="36" alt="CSS3" />
-  <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/javascript-colored.svg" width="36" height="36" alt="JavaScript" />
-</p>
+### `$ pytest open-source/`
 
-## 🛠️ Tools & IDEs
+```
+OSGeo/grass ......................................... 34 merged
 
-![VS Code](https://img.shields.io/badge/VSCode-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37726.svg?style=for-the-badge&logo=Jupyter&logoColor=white)
-![PyCharm](https://img.shields.io/badge/PyCharm-000000.svg?style=for-the-badge&logo=PyCharm&logoColor=green)
-![Sublime Text](https://img.shields.io/badge/Sublime%20Text-FF9800.svg?style=for-the-badge&logo=sublime-text&logoColor=white)
+  fix   i.cca            matrix computation, indexing, buffer sizing
+  fix   r3.gwflow        segfault
+  fix   i.evapo.mh       radiation conversion factor
+  test  i.fft, i.ifft    FFT + zero-crossing detection
+  test  i.smap           Bayesian MAP classification
+  test  i.ortho.*        orthorectification
+  test  i.eb.*           energy-balance modules
 
-## 🌱 Learning Goals
+=================== 34 passed, more in progress ===================
+```
+→ [see all PRs](https://github.com/OSGeo/grass/pulls?q=is%3Apr+author%3Ajayneel-shah18)
 
-- Deep Learning & Transformer Architectures
-- Advanced Data Structures & Algorithms
-- AI for Human-Centered Design
+### `$ ls ~/projects`
 
----
+| | project | what it does |
+|---|---|---|
+| 🧾 | **[OrderDesk](https://github.com/jayneel-shah18/PayPal-AI-Hackathon-OrderDesk)** | Turns messy customer orders into PayPal invoices. PayPal AI Hackathon |
+| 🔭 | **PromptOS** | Observability for LLM prompts. React, TypeScript, LangChain, Postgres |
+| ☁️ | **Affordability Digital Twin** | Cloud-native simulation platform on GCP + Kubernetes |
+| 📌 | **ApplyTrack** | Chrome extension that tracks job applications into a Kanban board |
+| 🗜️ | **Compression Pathways** | Distill vs. prune on ResNet / VGG / EfficientNet, scored on calibration too |
 
-## 🌐 Let's Connect
+### `$ cat stack.yaml`
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jayneel-m-shah/)
-[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=flat&logo=twitter&logoColor=white)](https://twitter.com/thejayneelshah)
-[![Medium](https://img.shields.io/badge/Medium-000000?style=flat&logo=medium&logoColor=white)](https://jayneelshah18.medium.com/)
-[![Email](https://img.shields.io/badge/Email-me-red?style=flat&logo=gmail&logoColor=white)](mailto:jayneel.shah18@gmail.com)
+```yaml
+languages: [python, typescript, c, c++, java, sql]
+ai_ml:     [pytorch, langchain, mcp, opencv, scikit-learn]
+backend:   [fastapi, node, postgres, bigquery, redis, celery]
+cloud:     [azure, gcp, kubernetes, docker, microsoft-graph]
+frontend:  [react, next.js, tailwind]
+```
+
+<p align="center"><sub><code>$ exit</code> · thanks for scrolling</sub></p>
